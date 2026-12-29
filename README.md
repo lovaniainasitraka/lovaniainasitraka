@@ -141,7 +141,7 @@
     <tr>
       <td align="center">
         <h3>🔴 IMPORTANT</h3>
-        <b> Recherche d'Alternance - Septembre 2027</b><br><br>
+        <b> Recherche d'Alternance - Juin 2027</b><br><br>
         Actuellement en B2 Informatique à Ynov, je suis à la recherche d'un contrat d'apprentissage (Niveau 6 RNCP) en <b>DevOps</b> ou <b>Data/IA</b> sur la métropole lilloise (Lille / Roubaix).
       </td>
     </tr>
